@@ -1,0 +1,18 @@
+{
+  "failed-in-completed-directory": {
+    "state": "failed",
+    "exit_code": 137
+  },
+  "pending-in-error-free-directory": {
+    "state": "running",
+    "exit_code": null
+  },
+  "failed-in-neutral-directory": {
+    "state": "failed",
+    "exit_code": 137
+  },
+  "success-control": {
+    "state": "succeeded",
+    "exit_code": 0
+  }
+}
